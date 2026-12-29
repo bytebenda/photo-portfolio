@@ -1,7 +1,7 @@
 // Site-wide settings.
 export default {
   // Shown in the browser tab and the top left corner.
-  name: "Dieter's portfolio",
+  name: 'DIETER’S.PORTFOLIO',
   // The photographer, shown in the page descriptions.
   author: 'Dieter Van Stijvendael',
   // The name in the footer copyright line.
