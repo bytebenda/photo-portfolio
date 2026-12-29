@@ -113,6 +113,31 @@
     "907c11b0e6f88473-w1-og1200.jpg"
    ]
   },
+  "dscf4823-4r3i0g.jpg": {
+   "sha256": "1d3b8fb1fca9b5e02a9686f0e1c595d944d13041049aa16273c41235c4bdd6d0",
+   "hash": "262cf9c8",
+   "width": 7728,
+   "height": 5152,
+   "taken": "2026:09:14 10:04:10",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "1d3b8fb1fca9b5e0-t400.avif",
+    "1d3b8fb1fca9b5e0-t800.avif",
+    "1d3b8fb1fca9b5e0-w1-l1600.avif",
+    "1d3b8fb1fca9b5e0-w1-l3000.avif",
+    "1d3b8fb1fca9b5e0-t400.webp",
+    "1d3b8fb1fca9b5e0-t800.webp",
+    "1d3b8fb1fca9b5e0-w1-l1600.webp",
+    "1d3b8fb1fca9b5e0-w1-l3000.webp",
+    "1d3b8fb1fca9b5e0-p640.webp",
+    "1d3b8fb1fca9b5e0-w1-og1200.jpg"
+   ]
+  },
   "dscf4823.jpg": {
    "sha256": "1d3b8fb1fca9b5e02a9686f0e1c595d944d13041049aa16273c41235c4bdd6d0",
    "hash": "262cf9c8",
@@ -136,6 +161,31 @@
     "1d3b8fb1fca9b5e0-w1-l3000.webp",
     "1d3b8fb1fca9b5e0-p640.webp",
     "1d3b8fb1fca9b5e0-w1-og1200.jpg"
+   ]
+  },
+  "dscf4836-bel7sh.jpg": {
+   "sha256": "35b8e429a7e7e755866c290bac5ddeda47d7574f99aa87847995ef93249a3583",
+   "hash": "e4cea282",
+   "width": 7728,
+   "height": 5152,
+   "taken": "2026:09:14 10:08:05",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "35b8e429a7e7e755-t400.avif",
+    "35b8e429a7e7e755-t800.avif",
+    "35b8e429a7e7e755-w1-l1600.avif",
+    "35b8e429a7e7e755-w1-l3000.avif",
+    "35b8e429a7e7e755-t400.webp",
+    "35b8e429a7e7e755-t800.webp",
+    "35b8e429a7e7e755-w1-l1600.webp",
+    "35b8e429a7e7e755-w1-l3000.webp",
+    "35b8e429a7e7e755-p640.webp",
+    "35b8e429a7e7e755-w1-og1200.jpg"
    ]
   },
   "dscf4836.jpg": {
@@ -163,6 +213,31 @@
     "35b8e429a7e7e755-w1-og1200.jpg"
    ]
   },
+  "dscf4843-xbq1fr.jpg": {
+   "sha256": "a89a02872a96660af6a459e8beb85bbeb343ff3b058e6c6e94596443ed2a2b5d",
+   "hash": "199eebc6",
+   "width": 5152,
+   "height": 7728,
+   "taken": "2026:09:14 10:11:37",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "a89a02872a96660a-t400.avif",
+    "a89a02872a96660a-t800.avif",
+    "a89a02872a96660a-w1-l1600.avif",
+    "a89a02872a96660a-w1-l3000.avif",
+    "a89a02872a96660a-t400.webp",
+    "a89a02872a96660a-t800.webp",
+    "a89a02872a96660a-w1-l1600.webp",
+    "a89a02872a96660a-w1-l3000.webp",
+    "a89a02872a96660a-p640.webp",
+    "a89a02872a96660a-w1-og1200.jpg"
+   ]
+  },
   "dscf4843.jpg": {
    "sha256": "a89a02872a96660af6a459e8beb85bbeb343ff3b058e6c6e94596443ed2a2b5d",
    "hash": "199eebc6",
@@ -186,6 +261,31 @@
     "a89a02872a96660a-w1-l3000.webp",
     "a89a02872a96660a-p640.webp",
     "a89a02872a96660a-w1-og1200.jpg"
+   ]
+  },
+  "dscf5075-w4eiho.jpg": {
+   "sha256": "36603640065e33c875b5848d02b72bd453b283bd71bffd3902ae26b366a40878",
+   "hash": "a0f77dad",
+   "width": 7728,
+   "height": 5152,
+   "taken": "2026:09:15 21:24:51",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "36603640065e33c8-t400.avif",
+    "36603640065e33c8-t800.avif",
+    "36603640065e33c8-w1-l1600.avif",
+    "36603640065e33c8-w1-l3000.avif",
+    "36603640065e33c8-t400.webp",
+    "36603640065e33c8-t800.webp",
+    "36603640065e33c8-w1-l1600.webp",
+    "36603640065e33c8-w1-l3000.webp",
+    "36603640065e33c8-p640.webp",
+    "36603640065e33c8-w1-og1200.jpg"
    ]
   },
   "dscf5075.jpg": {
@@ -213,6 +313,31 @@
     "36603640065e33c8-w1-og1200.jpg"
    ]
   },
+  "dscf5105-0bfyhh.jpg": {
+   "sha256": "95f8779685c6c66923cf5ca47743f6038009d014471fb009ee9eea27b28318d4",
+   "hash": "854cc31d",
+   "width": 7728,
+   "height": 5152,
+   "taken": "2026:09:15 21:43:42",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "95f8779685c6c669-t400.avif",
+    "95f8779685c6c669-t800.avif",
+    "95f8779685c6c669-w1-l1600.avif",
+    "95f8779685c6c669-w1-l3000.avif",
+    "95f8779685c6c669-t400.webp",
+    "95f8779685c6c669-t800.webp",
+    "95f8779685c6c669-w1-l1600.webp",
+    "95f8779685c6c669-w1-l3000.webp",
+    "95f8779685c6c669-p640.webp",
+    "95f8779685c6c669-w1-og1200.jpg"
+   ]
+  },
   "dscf5105.jpg": {
    "sha256": "95f8779685c6c66923cf5ca47743f6038009d014471fb009ee9eea27b28318d4",
    "hash": "854cc31d",
@@ -236,6 +361,31 @@
     "95f8779685c6c669-w1-l3000.webp",
     "95f8779685c6c669-p640.webp",
     "95f8779685c6c669-w1-og1200.jpg"
+   ]
+  },
+  "dscf5422-o8un_u.jpg": {
+   "sha256": "1f21ae8de3fe086b421ddae9213af5936d02b6e5192f23d50dec8f717b23d5c5",
+   "hash": "32a41c36",
+   "width": 3434,
+   "height": 5152,
+   "taken": "2026:09:21 14:31:19",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "1f21ae8de3fe086b-t400.avif",
+    "1f21ae8de3fe086b-t800.avif",
+    "1f21ae8de3fe086b-w1-l1600.avif",
+    "1f21ae8de3fe086b-w1-l3000.avif",
+    "1f21ae8de3fe086b-t400.webp",
+    "1f21ae8de3fe086b-t800.webp",
+    "1f21ae8de3fe086b-w1-l1600.webp",
+    "1f21ae8de3fe086b-w1-l3000.webp",
+    "1f21ae8de3fe086b-p640.webp",
+    "1f21ae8de3fe086b-w1-og1200.jpg"
    ]
   },
   "dscf5422.jpg": {
@@ -319,6 +469,31 @@
     "5ca89bbfaf425cf9-w1-og1200.jpg"
    ]
   },
+  "dscf5925-w-nesu.jpg": {
+   "sha256": "71043c6aad883d98f3aa577a87a1fbb259dbdcdd112fd3b8119f5e580b5c62ae",
+   "hash": "7299e200",
+   "width": 7728,
+   "height": 5152,
+   "taken": "2026:10:01 10:06:31",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "71043c6aad883d98-t400.avif",
+    "71043c6aad883d98-t800.avif",
+    "71043c6aad883d98-w1-l1600.avif",
+    "71043c6aad883d98-w1-l3000.avif",
+    "71043c6aad883d98-t400.webp",
+    "71043c6aad883d98-t800.webp",
+    "71043c6aad883d98-w1-l1600.webp",
+    "71043c6aad883d98-w1-l3000.webp",
+    "71043c6aad883d98-p640.webp",
+    "71043c6aad883d98-w1-og1200.jpg"
+   ]
+  },
   "dscf5925.jpg": {
    "sha256": "71043c6aad883d98f3aa577a87a1fbb259dbdcdd112fd3b8119f5e580b5c62ae",
    "hash": "7299e200",
@@ -342,6 +517,33 @@
     "71043c6aad883d98-w1-l3000.webp",
     "71043c6aad883d98-p640.webp",
     "71043c6aad883d98-w1-og1200.jpg"
+   ]
+  },
+  "dscf5927-73jgdd.jpg": {
+   "sha256": "9c199ef45ab2bb7dcb5ec05a0bec4fab89f1dc5a24cd0429003f3a4301511a9c",
+   "hash": "3cee5d19",
+   "width": 5152,
+   "height": 7728,
+   "taken": "2026:10:01 10:32:56",
+   "keywords": [
+    "beach"
+   ],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "9c199ef45ab2bb7d-t400.avif",
+    "9c199ef45ab2bb7d-t800.avif",
+    "9c199ef45ab2bb7d-w1-l1600.avif",
+    "9c199ef45ab2bb7d-w1-l3000.avif",
+    "9c199ef45ab2bb7d-t400.webp",
+    "9c199ef45ab2bb7d-t800.webp",
+    "9c199ef45ab2bb7d-w1-l1600.webp",
+    "9c199ef45ab2bb7d-w1-l3000.webp",
+    "9c199ef45ab2bb7d-p640.webp",
+    "9c199ef45ab2bb7d-w1-og1200.jpg"
    ]
   },
   "dscf5927.jpg": {
@@ -371,6 +573,31 @@
     "9c199ef45ab2bb7d-w1-og1200.jpg"
    ]
   },
+  "dscf5930-pkfmur.jpg": {
+   "sha256": "33253cc1d2209511e7f5280d96004f1924d5a6ae8e64dd50833d2cf2053871e2",
+   "hash": "18eb6263",
+   "width": 5152,
+   "height": 7728,
+   "taken": "2026:10:01 11:09:10",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "33253cc1d2209511-t400.avif",
+    "33253cc1d2209511-t800.avif",
+    "33253cc1d2209511-w1-l1600.avif",
+    "33253cc1d2209511-w1-l3000.avif",
+    "33253cc1d2209511-t400.webp",
+    "33253cc1d2209511-t800.webp",
+    "33253cc1d2209511-w1-l1600.webp",
+    "33253cc1d2209511-w1-l3000.webp",
+    "33253cc1d2209511-p640.webp",
+    "33253cc1d2209511-w1-og1200.jpg"
+   ]
+  },
   "dscf5930.jpg": {
    "sha256": "33253cc1d2209511e7f5280d96004f1924d5a6ae8e64dd50833d2cf2053871e2",
    "hash": "18eb6263",
@@ -394,6 +621,34 @@
     "33253cc1d2209511-w1-l3000.webp",
     "33253cc1d2209511-p640.webp",
     "33253cc1d2209511-w1-og1200.jpg"
+   ]
+  },
+  "dscf5933-em4c2y.jpg": {
+   "sha256": "177d1803a3ddf4afe0a99bde5eacaf8f3c21d9909c26a23280a6cc4e04b2ee02",
+   "hash": "dfe16654",
+   "width": 5152,
+   "height": 7728,
+   "taken": "2026:10:01 11:11:54",
+   "keywords": [
+    "nature",
+    "people"
+   ],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "177d1803a3ddf4af-t400.avif",
+    "177d1803a3ddf4af-t800.avif",
+    "177d1803a3ddf4af-w1-l1600.avif",
+    "177d1803a3ddf4af-w1-l3000.avif",
+    "177d1803a3ddf4af-t400.webp",
+    "177d1803a3ddf4af-t800.webp",
+    "177d1803a3ddf4af-w1-l1600.webp",
+    "177d1803a3ddf4af-w1-l3000.webp",
+    "177d1803a3ddf4af-p640.webp",
+    "177d1803a3ddf4af-w1-og1200.jpg"
    ]
   },
   "dscf5933.jpg": {
@@ -424,6 +679,31 @@
     "177d1803a3ddf4af-w1-og1200.jpg"
    ]
   },
+  "dscf5940-epbflc.jpg": {
+   "sha256": "d099fde2fcb0927b7c102b322d77a0f0f37cac4c47d5e8c970cab92b21bf9754",
+   "hash": "24331156",
+   "width": 5152,
+   "height": 7728,
+   "taken": "2026:10:01 13:22:10",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "d099fde2fcb0927b-t400.avif",
+    "d099fde2fcb0927b-t800.avif",
+    "d099fde2fcb0927b-w1-l1600.avif",
+    "d099fde2fcb0927b-w1-l3000.avif",
+    "d099fde2fcb0927b-t400.webp",
+    "d099fde2fcb0927b-t800.webp",
+    "d099fde2fcb0927b-w1-l1600.webp",
+    "d099fde2fcb0927b-w1-l3000.webp",
+    "d099fde2fcb0927b-p640.webp",
+    "d099fde2fcb0927b-w1-og1200.jpg"
+   ]
+  },
   "dscf5940.jpg": {
    "sha256": "d099fde2fcb0927b7c102b322d77a0f0f37cac4c47d5e8c970cab92b21bf9754",
    "hash": "24331156",
@@ -447,6 +727,31 @@
     "d099fde2fcb0927b-w1-l3000.webp",
     "d099fde2fcb0927b-p640.webp",
     "d099fde2fcb0927b-w1-og1200.jpg"
+   ]
+  },
+  "dscf5941-v1twpa.jpg": {
+   "sha256": "e4828ce6734f6b23f388a9f5ab1d223b42b5f4527bfa0ded42a1dd12b1525ea9",
+   "hash": "0a3ed3a5",
+   "width": 5152,
+   "height": 7728,
+   "taken": "2026:10:01 13:22:54",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "e4828ce6734f6b23-t400.avif",
+    "e4828ce6734f6b23-t800.avif",
+    "e4828ce6734f6b23-w1-l1600.avif",
+    "e4828ce6734f6b23-w1-l3000.avif",
+    "e4828ce6734f6b23-t400.webp",
+    "e4828ce6734f6b23-t800.webp",
+    "e4828ce6734f6b23-w1-l1600.webp",
+    "e4828ce6734f6b23-w1-l3000.webp",
+    "e4828ce6734f6b23-p640.webp",
+    "e4828ce6734f6b23-w1-og1200.jpg"
    ]
   },
   "dscf5941.jpg": {
@@ -474,6 +779,31 @@
     "e4828ce6734f6b23-w1-og1200.jpg"
    ]
   },
+  "dscf5942-vzlrp8.jpg": {
+   "sha256": "0f6782170a44715276d271d7390c4ab54d9da8cfb9ee06e43087450a9ccf989d",
+   "hash": "b799799c",
+   "width": 5152,
+   "height": 7728,
+   "taken": "2026:10:01 13:23:51",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "0f6782170a447152-t400.avif",
+    "0f6782170a447152-t800.avif",
+    "0f6782170a447152-w1-l1600.avif",
+    "0f6782170a447152-w1-l3000.avif",
+    "0f6782170a447152-t400.webp",
+    "0f6782170a447152-t800.webp",
+    "0f6782170a447152-w1-l1600.webp",
+    "0f6782170a447152-w1-l3000.webp",
+    "0f6782170a447152-p640.webp",
+    "0f6782170a447152-w1-og1200.jpg"
+   ]
+  },
   "dscf5942.jpg": {
    "sha256": "0f6782170a44715276d271d7390c4ab54d9da8cfb9ee06e43087450a9ccf989d",
    "hash": "b799799c",
@@ -499,6 +829,31 @@
     "0f6782170a447152-w1-og1200.jpg"
    ]
   },
+  "dscf5944-a8cqjh.jpg": {
+   "sha256": "24da82652ba07b6fe5728a238c7ad038772d0ec431f62b943e2b9a161792436d",
+   "hash": "e673c7c1",
+   "width": 5152,
+   "height": 7728,
+   "taken": "2026:10:01 13:26:20",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "24da82652ba07b6f-t400.avif",
+    "24da82652ba07b6f-t800.avif",
+    "24da82652ba07b6f-w1-l1600.avif",
+    "24da82652ba07b6f-w1-l3000.avif",
+    "24da82652ba07b6f-t400.webp",
+    "24da82652ba07b6f-t800.webp",
+    "24da82652ba07b6f-w1-l1600.webp",
+    "24da82652ba07b6f-w1-l3000.webp",
+    "24da82652ba07b6f-p640.webp",
+    "24da82652ba07b6f-w1-og1200.jpg"
+   ]
+  },
   "dscf5944.jpg": {
    "sha256": "24da82652ba07b6fe5728a238c7ad038772d0ec431f62b943e2b9a161792436d",
    "hash": "e673c7c1",
@@ -522,6 +877,31 @@
     "24da82652ba07b6f-w1-l3000.webp",
     "24da82652ba07b6f-p640.webp",
     "24da82652ba07b6f-w1-og1200.jpg"
+   ]
+  },
+  "dscf5946-cazh-r.jpg": {
+   "sha256": "27aa46e30d2b5cb070f054d54c7d96763923002212c013adfe54b90b0709d03f",
+   "hash": "a118f598",
+   "width": 5152,
+   "height": 7728,
+   "taken": "2026:10:01 13:27:43",
+   "keywords": [],
+   "tree": [],
+   "title": null,
+   "camera": "FUJIFILM X-T50",
+   "lens": "TAMRON 18-300mm F/3.5-6.3 DiIII-A VC VXD B061X",
+   "monochrome": false,
+   "outputs": [
+    "27aa46e30d2b5cb0-t400.avif",
+    "27aa46e30d2b5cb0-t800.avif",
+    "27aa46e30d2b5cb0-w1-l1600.avif",
+    "27aa46e30d2b5cb0-w1-l3000.avif",
+    "27aa46e30d2b5cb0-t400.webp",
+    "27aa46e30d2b5cb0-t800.webp",
+    "27aa46e30d2b5cb0-w1-l1600.webp",
+    "27aa46e30d2b5cb0-w1-l3000.webp",
+    "27aa46e30d2b5cb0-p640.webp",
+    "27aa46e30d2b5cb0-w1-og1200.jpg"
    ]
   },
   "dscf5946.jpg": {
