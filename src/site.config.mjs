@@ -2,8 +2,10 @@
 export default {
   // Shown in the browser tab and the top left corner.
   name: "Dieter's portfolio",
-  // The photographer, shown in the footer and the page descriptions.
+  // The photographer, shown in the page descriptions.
   author: 'Dieter Van Stijvendael',
+  // The name in the footer copyright line.
+  footerName: 'Dieter',
   description: 'Photography by Dieter Van Stijvendael',
   instagramUrl: 'https://www.instagram.com/dieter.vs/',
   // Google Drive folder that "npm run import" copies the photos from, subfolders included.
